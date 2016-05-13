@@ -20,7 +20,7 @@ How to Play:
 
 Type 'r' for rules.
 Type 'h' for a hint.
-Guess the keywords (case sensitive matters), but beware, wrong guesses and hints count against you. Guessing a correct word twice does not count against you. Can you guess all the keywords and become a keyword master?
+Guess the keywords (case sensitive matters), but beware, wrong guesses and hints used count against you. Guessing a correct word twice does not count against you. Can you guess all the keywords and become a keyword master?
 
 
 
