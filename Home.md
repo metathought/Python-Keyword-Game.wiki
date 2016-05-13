@@ -6,6 +6,7 @@ Welcome to the Python-Keyword-Game wiki!
                                          -Jeremy
 
 Features:
+
     Dynamic hint system (number of hints per keyword varies based on the words length)
 
     Numbers the correct guesses
