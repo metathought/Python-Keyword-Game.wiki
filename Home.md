@@ -3,7 +3,7 @@ Welcome to the Python-Keyword-Game wiki!
   This is the first project done completely on my own, it's not much but it came from  
 a problem. I realized that I hadn't learned all of the keywords yet, so I thought a 
 good solution would be to make a game out of it. A day and a half later, I knew the 
-keywords. I consider that a success, and isn't that what programming is all about; making. 
+keywords. I consider that a success, and isn't that what programming is all about; making 
 tools to better our lives?
 Once I knew the keywords, the project stayed with me and I rewrote parts, came up with  
 new ideas and made it a bit more complex. 
